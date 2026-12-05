@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Kaggle / project datasets (download separately; do not commit)
+train.csv
+test.csv
+store.csv
+sample_submission.csv
+data/
+datasets/
+
+# Generated predictions and trained model artifacts
+submission.csv
+*.joblib
+*.pkl
+*.pickle
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
